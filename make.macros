@@ -9,17 +9,22 @@
 # specifics ... will be replaced automatically machine dependent!
 lib_netcdff_path = 
 inc_netcdff_path = 
-lib_netcdf_path  = /usr/lib/x86_64-linux-gnu
-inc_netcdf_path  = /usr/include
-lib_ncio_path    = /home/jbrenner/ncio/lib
-inc_ncio_path    = /home/jbrenner/ncio/include
+lib_netcdf_path  = /usr/local/install/netcdf-4.3.2p/lib/
+inc_netcdf_path  = /usr/local/install/netcdf-4.3.2p/include
+lib_ncio_path    = /home/clim01/aquiquet/iLOVECLIM/iLOVECLIM_trunk/ncio/library
+inc_ncio_path    = /home/clim01/aquiquet/iLOVECLIM/iLOVECLIM_trunk/ncio/.obj
 
 objdir           = .obj
-fc_compiler_path = /usr/bin/gfortran
-fc_fmakedep_path = /home/jbrenner/makedepf90-2.8.8/makedepf90
+# module load intel-fcomp/2020
+# module load netcdf/4p
+# nc-config --all
+#fc_compiler_path = /usr/local/install/intel-fcomp-2020/compilers_and_libraries_2020.1.217/linux/bin/intel64/ifort
+fc_compiler_path = /usr/local/install/intel-fcomp-2020/compilers_and_libraries/linux/bin/intel64/ifort
+#fc_fmakedep_path = /home/clim01/aquiquet/iLOVECLIM/iLOVECLIM_trunk/extras/libs/makedepf90/makedepf90-2.8.8/makedepf90
+fc_fmakedep_path = /usr/bin/makedepf90
 
-include gfortran.options
-
+#include gfortran.options
+include ifort.options
 # Generics, using the so constructed compiler.options
 
 FC                  = ${fc_compiler_path}
