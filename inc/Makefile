@@ -15,6 +15,7 @@ srcdir:=/home/users/jbrenner/GeoDS/src
 objdir:=/home/users/jbrenner/GeoDS/inc
 FC:=ifort
 FFLAGS:=-O2 -fp-model strict -fimf-use-svml=true -mcmodel=medium -fimf-arch-consistency=true -shared-intel -traceback -I$(objdir) -qopenmp -module $(objdir)
+# options for gfortran : FFLAGS := -O2 -ffp-contract=off -fno-fast-math -mcmodel=medium -fbacktrace -fopenmp -J$(objdir) -I$(objdir)
 
 include geods_includes.mk
 
