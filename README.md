@@ -11,7 +11,7 @@
 # 1) cd inc/
 # 2) make clean
 # 3) make exec
-# 4) ./exec (to run the executable)
+# 4) ./GeoDS.x (to run the executable)
 
 # On the contrary, if you only need the library, run the following commands : 
 
