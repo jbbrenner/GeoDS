@@ -14,7 +14,7 @@ MODULE Parametrization
   INTEGER, PARAMETER :: str_len = 256
   INTEGER, PARAMETER :: months_nbr = 12
   REAL, PARAMETER :: pdt_geods = 20.0
-  CHARACTER (LEN=str_len) :: Configuration_file = "/home/users/jbrenner/GeoDS/config_GRISLI_2km.nml"
+  CHARACTER (LEN=str_len) :: Configuration_file = "/home/users/jbrenner/GeoDS/Configuration_File.nml"
   CHARACTER(LEN=str_len) :: config_namelist_blockname !String storing a blockname of the configuration file's namelist
   INTEGER :: ios, fu !Test variables
   DOUBLE PRECISION, PARAMETER :: T_conv = 273.15
