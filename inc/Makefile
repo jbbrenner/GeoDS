@@ -24,7 +24,5 @@ geods-static: $(geods_base)
 	@echo " "
 	@echo "    $(objdir)/libgeods.a is ready."
 
-geods-exec: $(exec)
-	$(exec)
 clean:
 	@rm -f $(objdir)/*.o $(objdir)/*.mod $(objdir)/libgeods.a $(objdir)/exec
